@@ -3,6 +3,7 @@ Welcome to the ramonrivas wiki!
 
 Background
 Ramon Sean Rivas, born in Queens, New York, 
+![](https://lh3.googleusercontent.com/hVFjIWSwoSj2Q8DAUA62z0ym244sKQyQaxyzy8cwGFvCCZXy2ZD4o7IYeAYutObkrOXSzcEqHfqFiekkFmTHpd0=w600-h600)
 
 Ramon is of Dominican origin by Father and Jamaican by Mother.
 
