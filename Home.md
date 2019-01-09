@@ -6,6 +6,7 @@ Ramon Sean Rivas, born in Queens, New York,
 ![](https://lh3.googleusercontent.com/hVFjIWSwoSj2Q8DAUA62z0ym244sKQyQaxyzy8cwGFvCCZXy2ZD4o7IYeAYutObkrOXSzcEqHfqFiekkFmTHpd0=w600-h600)
 
 Ramon is of Dominican origin by Father and Jamaican by Mother.
+![Acts](https://i.ibb.co/DQpJzGH/Untitled.png)
 
 Ramon Sean Rivas (born February 9, 1980) better known by his stage name 9000, is an award winning American audio engineer and vocal arranger.Rivas was signed to So So Def Recordings as an in-house engineer. He is perhaps best known for collaborating with Jay Z, Alicia Keys and Beyonce.
 
